@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WorldCheck · Quay 01</title>
+<style>
+*{box-sizing:border-box}body{background:#102634;color:#f7f7ee;font:16px system-ui;margin:0}article{display:grid;grid-template-columns:310px 1fr;max-width:1480px;margin:auto;align-items:center}aside{padding:32px;background:#163544;border-right:1px solid #315364;min-height:100vh}h1{letter-spacing:-1.6px;margin:4px 0 24px;font-size:36px}h2{font-size:42px;margin:0}small,label{color:#a4c4ce;font-size:13px;letter-spacing:.06em}label{display:block;margin:15px 0}select,button{font:inherit;background:#0a2332;color:white;border:1px solid #507080;border-radius:6px;padding:.7em;width:100%;margin-top:5px}button{cursor:pointer}#play{background:#75f1ca;color:#0b2635;font-weight:700}main{min-width:0;padding:2vw}svg{display:block;width:100%;height:auto;max-height:78vh}#info{color:#75f1ca;font-weight:bold}#info.fail{color:#ffa679}#result{font:15px monospace;min-height:2em}p{line-height:1.5}
+@media(max-width:720px){article{display:block}aside{min-height:auto;padding:16px}main{padding:14px}label{display:inline-block;width:48%;vertical-align:top;margin:6px 0}button{width:48%}h1,h2{font-size:26px;margin:4px 0}}
+</style>
+<article><aside><small>QUAY 01 &nbsp; / &nbsp; ROUTE LAB</small><h1>WorldCheck</h1><small>ROUTES CLEAR</small><h2 id="total"></h2>
+<label>Scene variant<select id="fault"></select></label>
+<label>Route<select id="route"></select></label>
+<label>Walker<select id="actor"></select></label>
+<label><input id="reverse" type="checkbox"> Reverse direction</label>
+<button id="play">Replay · 2×</button> <button id="turn">Rotate view</button>
+<p><small>Green shows travel. Red marks the first failure. Translucent orange reveals a hidden collider.</small></p>
+</aside><main aria-live="polite"><p id="info"></p><p id="result"></p></main></article>
+<script>/*BUNDLE*/</script></html>
