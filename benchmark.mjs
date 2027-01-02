@@ -1,8 +1,9 @@
+import {cpus,totalmem} from 'node:os'
 import {Grid} from './dist/grid.js'
 import {obstacles,names,district,changeSet} from './dist/districts.js'
 import {mobility} from './dist/core.js'
 import {strict as assert} from 'node:assert'
-const result={node:process.version,platform:process.platform,measurements:[],closures:{}}
+const result={cpu:cpus()[0]?.model,ramBytes:totalmem(),node:process.version,platform:process.platform,measurements:[],closures:{}}
 for(const n of [1000,10000,100000]){
  const all=obstacles(n),start=performance.now(),grid=new Grid(all)
  const indexed=performance.now()

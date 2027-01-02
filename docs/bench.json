@@ -1,27 +1,29 @@
 {
+  "cpu": "Intel(R) Core(TM) Ultra 9 275HX",
+  "ramBytes": 33693315072,
   "node": "v24.18.0",
   "platform": "win32",
   "measurements": [
     {
       "n": 1000,
-      "buildMs": 1.3139000000000038,
-      "indexMs": 1.779599999999995,
-      "linearMs": 7.6052000000000035,
-      "heapBytes": 7226056
+      "buildMs": 1.8729000000000013,
+      "indexMs": 2.2697000000000003,
+      "linearMs": 9.456400000000002,
+      "heapBytes": 5988576
     },
     {
       "n": 10000,
-      "buildMs": 4.317799999999998,
-      "indexMs": 0.8489000000000004,
-      "linearMs": 41.367799999999995,
-      "heapBytes": 9297120
+      "buildMs": 4.321799999999996,
+      "indexMs": 1.492900000000006,
+      "linearMs": 51.1904,
+      "heapBytes": 8082192
     },
     {
       "n": 100000,
-      "buildMs": 36.2958,
-      "indexMs": 1.0679000000000087,
-      "linearMs": 581.1707,
-      "heapBytes": 61617480
+      "buildMs": 33.9537,
+      "indexMs": 0.9018000000000086,
+      "linearMs": 454.52420000000006,
+      "heapBytes": 61261384
     }
   ],
   "closures": {
@@ -30,30 +32,30 @@
         "construction"
       ],
       "lost": [
-        "Riverside-0--6--6-to-Riverside-0--2--6/forward",
-        "Riverside-0--6--6-to-Riverside-0--2--6/reverse"
+        "Riverside-0--6.2--6-to-Riverside-0--1.8--6/forward",
+        "Riverside-0--6.2--6-to-Riverside-0--1.8--6/reverse"
       ],
       "recovered": [],
       "contacts": [
         {
-          "edge": "Riverside-0--6--6-to-Riverside-0--2--6/forward",
+          "edge": "Riverside-0--6.2--6-to-Riverside-0--1.8--6/forward",
           "reason": "OBSTRUCTION",
           "object": "construction",
-          "x": -4.358208955223881,
+          "x": -4.34421768707483,
           "y": 0,
           "z": -6,
-          "tick": 55,
-          "support": "Riverside-0--6--6-to-Riverside-0--2--6"
+          "tick": 62,
+          "support": "Riverside-0--6.2--6-to-Riverside-0--1.8--6"
         },
         {
-          "edge": "Riverside-0--6--6-to-Riverside-0--2--6/reverse",
+          "edge": "Riverside-0--6.2--6-to-Riverside-0--1.8--6/reverse",
           "reason": "OBSTRUCTION",
           "object": "construction",
-          "x": -3.6417910447761193,
+          "x": -3.65578231292517,
           "y": 0,
           "z": -6,
-          "tick": 55,
-          "support": "Riverside-0--6--6-to-Riverside-0--2--6"
+          "tick": 62,
+          "support": "Riverside-0--6.2--6-to-Riverside-0--1.8--6"
         }
       ]
     },
@@ -94,30 +96,30 @@
         "construction"
       ],
       "lost": [
-        "Old town-0--6--6-to-Old town-0--2--6/forward",
-        "Old town-0--6--6-to-Old town-0--2--6/reverse"
+        "Old town-0--5.7--6.5-to-Old town-0--0.5--6.5/forward",
+        "Old town-0--5.7--6.5-to-Old town-0--0.5--6.5/reverse"
       ],
       "recovered": [],
       "contacts": [
         {
-          "edge": "Old town-0--6--6-to-Old town-0--2--6/forward",
+          "edge": "Old town-0--5.7--6.5-to-Old town-0--0.5--6.5/forward",
           "reason": "OBSTRUCTION",
           "object": "construction",
-          "x": -4.358208955223881,
+          "x": -3.4586206896551728,
           "y": 0,
-          "z": -6,
-          "tick": 55,
-          "support": "Old town-0--6--6-to-Old town-0--2--6"
+          "z": -6.5,
+          "tick": 75,
+          "support": "Old town-0--5.7--6.5-to-Old town-0--0.5--6.5"
         },
         {
-          "edge": "Old town-0--6--6-to-Old town-0--2--6/reverse",
+          "edge": "Old town-0--5.7--6.5-to-Old town-0--0.5--6.5/reverse",
           "reason": "OBSTRUCTION",
           "object": "construction",
-          "x": -3.6417910447761193,
+          "x": -2.7413793103448274,
           "y": 0,
-          "z": -6,
-          "tick": 55,
-          "support": "Old town-0--6--6-to-Old town-0--2--6"
+          "z": -6.5,
+          "tick": 75,
+          "support": "Old town-0--5.7--6.5-to-Old town-0--0.5--6.5"
         }
       ]
     },
@@ -126,30 +128,30 @@
         "construction"
       ],
       "lost": [
-        "Factory-0--6--6-to-Factory-0--2--6/forward",
-        "Factory-0--6--6-to-Factory-0--2--6/reverse"
+        "Factory-0--6.5--5.75-to-Factory-0--3.9--5.75/forward",
+        "Factory-0--6.5--5.75-to-Factory-0--3.9--5.75/reverse"
       ],
       "recovered": [],
       "contacts": [
         {
-          "edge": "Factory-0--6--6-to-Factory-0--2--6/forward",
+          "edge": "Factory-0--6.5--5.75-to-Factory-0--3.9--5.75/forward",
           "reason": "OBSTRUCTION",
           "object": "construction",
-          "x": -4.358208955223881,
+          "x": -5.543678160919541,
           "y": 0,
-          "z": -6,
-          "tick": 55,
-          "support": "Factory-0--6--6-to-Factory-0--2--6"
+          "z": -5.75,
+          "tick": 32,
+          "support": "Factory-0--6.5--5.75"
         },
         {
-          "edge": "Factory-0--6--6-to-Factory-0--2--6/reverse",
+          "edge": "Factory-0--6.5--5.75-to-Factory-0--3.9--5.75/reverse",
           "reason": "OBSTRUCTION",
           "object": "construction",
-          "x": -3.6417910447761193,
+          "x": -4.85632183908046,
           "y": 0,
-          "z": -6,
-          "tick": 55,
-          "support": "Factory-0--6--6-to-Factory-0--2--6"
+          "z": -5.75,
+          "tick": 32,
+          "support": "Factory-0--3.9--5.75"
         }
       ]
     },
@@ -158,30 +160,30 @@
         "construction"
       ],
       "lost": [
-        "City-0--6--6-to-City-0--2--6/forward",
-        "City-0--6--6-to-City-0--2--6/reverse"
+        "City-0--6--6-to-City-0--3--6/forward",
+        "City-0--6--6-to-City-0--3--6/reverse"
       ],
       "recovered": [],
       "contacts": [
         {
-          "edge": "City-0--6--6-to-City-0--2--6/forward",
+          "edge": "City-0--6--6-to-City-0--3--6/forward",
           "reason": "OBSTRUCTION",
           "object": "construction",
-          "x": -4.358208955223881,
+          "x": -4.86,
           "y": 0,
           "z": -6,
-          "tick": 55,
-          "support": "City-0--6--6-to-City-0--2--6"
+          "tick": 38,
+          "support": "City-0--6--6-to-City-0--3--6"
         },
         {
-          "edge": "City-0--6--6-to-City-0--2--6/reverse",
+          "edge": "City-0--6--6-to-City-0--3--6/reverse",
           "reason": "OBSTRUCTION",
           "object": "construction",
-          "x": -3.6417910447761193,
+          "x": -4.14,
           "y": 0,
           "z": -6,
-          "tick": 55,
-          "support": "City-0--6--6-to-City-0--2--6"
+          "tick": 38,
+          "support": "City-0--6--6-to-City-0--3--6"
         }
       ]
     }

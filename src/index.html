@@ -15,6 +15,8 @@
 <button id="play">Replay · 2×</button> <button id="turn">Rotate view</button>
 <label>Frame <output id="frame"></output><input style="width:100%" id="time" min="0" type="range" value="0"></label>
 <label><input type="checkbox" id="isolate"> Isolate floor</label>
+<label><input type="checkbox" id="network"> Route coverage</label>
+<p><small>Teal marks clear paths. Coral marks blocked paths. Gold marks current support.</small></p>
 <p><small>Green shows travel. Red marks the first failure. Translucent orange reveals a hidden collider.</small></p>
-</aside><main aria-live="polite"><p id="info"></p><p id="result"></p></main></article>
+</aside><main aria-live="polite"><p id="info"></p><p id="result"></p><small id="support"></small> · <small id="fps" aria-live="off"></small></main></article>
 <script>/*BUNDLE*/</script></html>
