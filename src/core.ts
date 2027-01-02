@@ -43,7 +43,8 @@ export function run(site:Site, route:Path, actor:Walker, reverse=false) {
   const signature=JSON.stringify([site,route,actor,reverse,HZ,SPEED])
   const contract=JSON.stringify([route,actor,reverse,HZ,SPEED])
   const initial=reverse?route.endY:route.startY
-  if(initial!==undefined&&!Number.isFinite(initial))throw Error("Invalid start elevation")
+  const target=reverse?route.startY:route.endY
+  if([initial,target].some(v=>v!==undefined&&!Number.isFinite(v)))throw Error("Invalid route elevation")
   const trace:Frame[]=[]
   const space=new Grid(site.solids)
   const floorGrid=new Grid(site.floors)
@@ -97,6 +98,13 @@ export function run(site:Site, route:Path, actor:Walker, reverse=false) {
     const n=Math.ceil(Math.hypot(dx,dz)*HZ/SPEED)
     if(!Number.isFinite(n)||n+trace.length>100000) throw Error("Route exceeds step budget")
     for(let j=1;j<=n&&!failure;j++) failure=sample(x+dx*j/n,z+dz*j/n)
+  }
+  if(!failure&&target!==undefined){
+    const last=trace.at(-1)!
+    if(Math.abs(last.y-target)>EPS){
+      trace.pop()
+      failure={...last,reason:"WRONG_LEVEL",object:last.support}
+    }
   }
   return {revision:site.revision,route:route.id,reverse,signature,contract,trace,failure,
     status:failure?"BLOCKED":"PASS"}
