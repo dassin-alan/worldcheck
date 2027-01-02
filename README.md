@@ -27,8 +27,21 @@ Pass a local JSON file instead of a variant. Coordinates are in metres. XZ locat
 {"site":{"revision":"v1","floors":[{"id":"court","x":0,"z":0,"width":6,"depth":4,"bottom":-0.2,"height":0.2,"color":15592426}],"solids":[]},"routes":[{"id":"cross","points":[[-2,0],[2,0]]}]}
 ~~~
 
-An optional floor `rise` increases linearly along X. Solids are axis-aligned boxes. Each 1/60 s tick advances up to 3 cm. The support probe samples the center, checks grade and vertical displacement, then tests the upright disk against obstacles. Initial overlaps count. Overhangs above half height are classified as headroom failures. Thin gaps below the sampling interval, arbitrary meshes, sliding and dynamic rigid bodies are outside this model. Test the target game separately.
+An optional floor `rise` increases linearly along X. Solids are boxes with optional yaw. Each 1/60 s tick advances up to 3 cm. The support probe samples the center, checks grade and vertical displacement, then tests the upright disk against obstacles. Initial overlaps count. Overhangs above half height are classified as headroom failures. Thin gaps below the sampling interval, arbitrary meshes, sliding and dynamic rigid bodies are outside this model. Test the target game separately.
 
 ## Provenance
 
 Original geometry and synthetic routes. The build uses TypeScript, esbuild and Three.js. The offline file includes the Three.js license. jsdom tests interactions without a GPU. Browser usability still needs human review.
+
+## District explorer
+
+After npm test, open dist/index.html and switch from Quay to Station. Set Construction, scrub the last contact and compare map, follow and first-person views. Isolate a station deck to inspect stacked edges.
+
+~~~sh
+node compare.mjs Station Station cart
+node benchmark.mjs
+~~~
+
+The closure command returns 2 on a lost traversal. Two JSON layouts can replace the named district arguments if the routes match. Reports include the changed IDs, affected directions and first contacts. Use startY and endY when endpoints overlap decks. A yaw in radians rotates a box about Y. The wheelchair, bicycle and cart profiles add four support probes and a minimum-turn-length check. These proxies do not certify accessible construction or model vehicle dynamics.
+
+Five procedural grids share a street generator with distinct obstacles, 168 directed source paths before reversal and six profiles. Station has three disconnected levels. The [local benchmark](docs/bench.json) compares 80 indexed queries against full scans at each size. These are collision queries, separate from display performance. Grid edges are not unique city layouts. The 3 cm sampling limit still applies to gaps.

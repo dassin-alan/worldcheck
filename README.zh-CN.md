@@ -24,3 +24,9 @@ node dist/cli.js low-canopy tall --trace
 |low-canopy|通行结果随身高变化|
 
 命令行返回 0 表示通行，2 表示阻断。最后一条命令预期阻断。比较报告时核对场景版本和完整输入。程序按 60 Hz 采样，用圆柱与轴对齐盒检测阻挡，中心探针判断支撑面。小于采样间隔的缺口可能漏检，不模拟跳跃、滑动或动态刚体。自动化覆盖轨迹与界面操作，真人体验另行记录。
+
+## 多层街区
+
+运行 npm test 后打开 dist/index.html，选择 Station，再切换 Construction。滑动时间轴查看首次接触，使用 Isolate floor 隐藏其他楼层。五个街区复用路网生成器，包含 168 条边、六种运动配置，正反共 2,016 次。
+
+运行 node compare.mjs Station Station cart 查看道路封闭影响，丢失通行路径时退出码为 2。node benchmark.mjs 比较网格索引与全量遍历。多层重叠起点需明确 startY 和 endY。车辆与轮椅仅为工程代理模型。任意网格、动态刚体与采样间隔以内的窄缝仍在验证范围之外。
