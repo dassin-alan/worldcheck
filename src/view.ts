@@ -124,13 +124,16 @@ function refresh(){
   }
   scrub.oninput=()=>{cancelAnimationFrame(timer);el("fps").textContent="Paused";pose(+scrub.value)}
   function animate(now:number){
-    const i=Math.min(+scrub.max,Math.floor((now-start)*HZ*2))
+    const max=+scrub.max
+    // rAF timestamps are milliseconds and can predate the captured start.
+    const elapsed=Math.max(0,now-start)
+    const i=Math.min(max,Math.max(0,Math.floor(elapsed*HZ*2/1000)))
     pose(i)
-    if(now>start){
+    if(elapsed>0){
       if(firstPaint===0) firstPaint=now
       else if(now>firstPaint) el("fps").textContent=(++intervals*1000/(now-firstPaint)).toFixed(1)+" fps · local replay"
     }
-    if(i<report.trace.length-1)timer=requestAnimationFrame(animate)
+    if(i<max)timer=requestAnimationFrame(animate)
   }
   animate(start)
 }
