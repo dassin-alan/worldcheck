@@ -1,5 +1,5 @@
 import {readFileSync} from "node:fs"
-import {profiles,run} from "./core.js"
+import {mobility as profiles,run} from "./core.js"
 import {campus,routes,faults,type Fault} from "./site.js"
 const [variant="clear",who="standard",detail]=process.argv.slice(2)
 const custom=variant.endsWith(".json")?JSON.parse(readFileSync(variant,"utf8")):null

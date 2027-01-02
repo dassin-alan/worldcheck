@@ -36,5 +36,13 @@ test('offline viewer displays results and changes route on fault',()=>{
   assert.match(doc.querySelector('#result').textContent,/NO_FLOOR/)
   assert.ok(doc.querySelectorAll('svg path').length>10)
   doc.querySelector('#turn').click()
+  const zone=doc.querySelector('#zone')
+  zone.value='Station';zone.onchange()
+  assert.equal(doc.querySelector('#total').textContent,'144 / 144')
+  box.value='Construction';box.onchange()
+  assert.match(doc.querySelector('#info').textContent,/REGRESSION/)
+  const scrub=doc.querySelector('#time')
+  scrub.value='8';scrub.oninput()
+  assert.match(doc.querySelector('#frame').textContent,/^8 /)
  }finally{dom.window.close()}
 })

@@ -1,0 +1,189 @@
+{
+  "node": "v24.18.0",
+  "platform": "win32",
+  "measurements": [
+    {
+      "n": 1000,
+      "buildMs": 1.3139000000000038,
+      "indexMs": 1.779599999999995,
+      "linearMs": 7.6052000000000035,
+      "heapBytes": 7226056
+    },
+    {
+      "n": 10000,
+      "buildMs": 4.317799999999998,
+      "indexMs": 0.8489000000000004,
+      "linearMs": 41.367799999999995,
+      "heapBytes": 9297120
+    },
+    {
+      "n": 100000,
+      "buildMs": 36.2958,
+      "indexMs": 1.0679000000000087,
+      "linearMs": 581.1707,
+      "heapBytes": 61617480
+    }
+  ],
+  "closures": {
+    "Riverside": {
+      "changed": [
+        "construction"
+      ],
+      "lost": [
+        "Riverside-0--6--6-to-Riverside-0--2--6/forward",
+        "Riverside-0--6--6-to-Riverside-0--2--6/reverse"
+      ],
+      "recovered": [],
+      "contacts": [
+        {
+          "edge": "Riverside-0--6--6-to-Riverside-0--2--6/forward",
+          "reason": "OBSTRUCTION",
+          "object": "construction",
+          "x": -4.358208955223881,
+          "y": 0,
+          "z": -6,
+          "tick": 55,
+          "support": "Riverside-0--6--6-to-Riverside-0--2--6"
+        },
+        {
+          "edge": "Riverside-0--6--6-to-Riverside-0--2--6/reverse",
+          "reason": "OBSTRUCTION",
+          "object": "construction",
+          "x": -3.6417910447761193,
+          "y": 0,
+          "z": -6,
+          "tick": 55,
+          "support": "Riverside-0--6--6-to-Riverside-0--2--6"
+        }
+      ]
+    },
+    "Station": {
+      "changed": [
+        "construction"
+      ],
+      "lost": [
+        "Station-0--6--6-to-Station-0--2--6/forward",
+        "Station-0--6--6-to-Station-0--2--6/reverse"
+      ],
+      "recovered": [],
+      "contacts": [
+        {
+          "edge": "Station-0--6--6-to-Station-0--2--6/forward",
+          "reason": "OBSTRUCTION",
+          "object": "construction",
+          "x": -4.358208955223881,
+          "y": 0,
+          "z": -6,
+          "tick": 55,
+          "support": "Station-0--6--6-to-Station-0--2--6"
+        },
+        {
+          "edge": "Station-0--6--6-to-Station-0--2--6/reverse",
+          "reason": "OBSTRUCTION",
+          "object": "construction",
+          "x": -3.6417910447761193,
+          "y": 0,
+          "z": -6,
+          "tick": 55,
+          "support": "Station-0--6--6-to-Station-0--2--6"
+        }
+      ]
+    },
+    "Old town": {
+      "changed": [
+        "construction"
+      ],
+      "lost": [
+        "Old town-0--6--6-to-Old town-0--2--6/forward",
+        "Old town-0--6--6-to-Old town-0--2--6/reverse"
+      ],
+      "recovered": [],
+      "contacts": [
+        {
+          "edge": "Old town-0--6--6-to-Old town-0--2--6/forward",
+          "reason": "OBSTRUCTION",
+          "object": "construction",
+          "x": -4.358208955223881,
+          "y": 0,
+          "z": -6,
+          "tick": 55,
+          "support": "Old town-0--6--6-to-Old town-0--2--6"
+        },
+        {
+          "edge": "Old town-0--6--6-to-Old town-0--2--6/reverse",
+          "reason": "OBSTRUCTION",
+          "object": "construction",
+          "x": -3.6417910447761193,
+          "y": 0,
+          "z": -6,
+          "tick": 55,
+          "support": "Old town-0--6--6-to-Old town-0--2--6"
+        }
+      ]
+    },
+    "Factory": {
+      "changed": [
+        "construction"
+      ],
+      "lost": [
+        "Factory-0--6--6-to-Factory-0--2--6/forward",
+        "Factory-0--6--6-to-Factory-0--2--6/reverse"
+      ],
+      "recovered": [],
+      "contacts": [
+        {
+          "edge": "Factory-0--6--6-to-Factory-0--2--6/forward",
+          "reason": "OBSTRUCTION",
+          "object": "construction",
+          "x": -4.358208955223881,
+          "y": 0,
+          "z": -6,
+          "tick": 55,
+          "support": "Factory-0--6--6-to-Factory-0--2--6"
+        },
+        {
+          "edge": "Factory-0--6--6-to-Factory-0--2--6/reverse",
+          "reason": "OBSTRUCTION",
+          "object": "construction",
+          "x": -3.6417910447761193,
+          "y": 0,
+          "z": -6,
+          "tick": 55,
+          "support": "Factory-0--6--6-to-Factory-0--2--6"
+        }
+      ]
+    },
+    "City": {
+      "changed": [
+        "construction"
+      ],
+      "lost": [
+        "City-0--6--6-to-City-0--2--6/forward",
+        "City-0--6--6-to-City-0--2--6/reverse"
+      ],
+      "recovered": [],
+      "contacts": [
+        {
+          "edge": "City-0--6--6-to-City-0--2--6/forward",
+          "reason": "OBSTRUCTION",
+          "object": "construction",
+          "x": -4.358208955223881,
+          "y": 0,
+          "z": -6,
+          "tick": 55,
+          "support": "City-0--6--6-to-City-0--2--6"
+        },
+        {
+          "edge": "City-0--6--6-to-City-0--2--6/reverse",
+          "reason": "OBSTRUCTION",
+          "object": "construction",
+          "x": -3.6417910447761193,
+          "y": 0,
+          "z": -6,
+          "tick": 55,
+          "support": "City-0--6--6-to-City-0--2--6"
+        }
+      ]
+    }
+  }
+}
